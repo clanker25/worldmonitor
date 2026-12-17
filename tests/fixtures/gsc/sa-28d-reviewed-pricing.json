@@ -1,0 +1,14 @@
+{
+  "rows": [
+    {
+      "keys": [
+        "world monitor pricing"
+      ],
+      "clicks": 1,
+      "impressions": 40,
+      "ctr": 1.05,
+      "position": 6.5
+    }
+  ],
+  "responseAggregationType": "byQuery"
+}
