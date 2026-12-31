@@ -1,0 +1,170 @@
+{
+  "comment": "/pro subapp bundle-size budgets (#7119). Gated on raw bytes: per chunk ±max(2048 B, 2%), total ±max(16384 B, 0.25%). Tolerance fields here are informational — the gate enforces its own constants and rejects a snapshot that disagrees. Regenerate after \"npm run build:pro && VITE_VARIANT=full ./node_modules/.bin/vite build\" with: npm run bundle:budgets:pro",
+  "surface": "pro",
+  "variant": "pro",
+  "tolerancePct": 2,
+  "toleranceBytes": 2048,
+  "totalTolerancePct": 0.25,
+  "totalToleranceBytes": 32768,
+  "total": {
+    "raw": 2270469
+  },
+  "chunks": {
+    "CheckoutReview": {
+      "raw": 5020,
+      "files": 1
+    },
+    "LiveBriefCard": {
+      "raw": 4525,
+      "files": 1
+    },
+    "PlanComparisonTable": {
+      "raw": 5888,
+      "files": 1
+    },
+    "PricingConversation": {
+      "raw": 8014,
+      "files": 1
+    },
+    "ar": {
+      "raw": 66000,
+      "files": 1
+    },
+    "bg": {
+      "raw": 75801,
+      "files": 1
+    },
+    "cs": {
+      "raw": 48616,
+      "files": 1
+    },
+    "de": {
+      "raw": 48547,
+      "files": 2
+    },
+    "el": {
+      "raw": 79619,
+      "files": 1
+    },
+    "es": {
+      "raw": 50287,
+      "files": 1
+    },
+    "fa": {
+      "raw": 70759,
+      "files": 1
+    },
+    "fr": {
+      "raw": 52590,
+      "files": 1
+    },
+    "hi": {
+      "raw": 90759,
+      "files": 1
+    },
+    "hr": {
+      "raw": 47510,
+      "files": 0
+    },
+    "hu": {
+      "raw": 52672,
+      "files": 0
+    },
+    "id": {
+      "raw": 47580,
+      "files": 1
+    },
+    "index": {
+      "raw": 463534,
+      "files": 2
+    },
+    "it": {
+      "raw": 48401,
+      "files": 0
+    },
+    "ja": {
+      "raw": 58024,
+      "files": 1
+    },
+    "ko": {
+      "raw": 50547,
+      "files": 0
+    },
+    "nl": {
+      "raw": 47030,
+      "files": 1
+    },
+    "pl": {
+      "raw": 49233,
+      "files": 1
+    },
+    "plan-review": {
+      "raw": 5867,
+      "files": 1
+    },
+    "pt": {
+      "raw": 49480,
+      "files": 1
+    },
+    "ro": {
+      "raw": 50521,
+      "files": 1
+    },
+    "ru": {
+      "raw": 77237,
+      "files": 1
+    },
+    "sentry": {
+      "raw": 82772,
+      "files": 1
+    },
+    "sign-up-escape-funnel": {
+      "raw": 1455,
+      "files": 1
+    },
+    "story-dedupe": {
+      "raw": 12472,
+      "files": 1
+    },
+    "sv": {
+      "raw": 46859,
+      "files": 2
+    },
+    "sw": {
+      "raw": 49238,
+      "files": 1
+    },
+    "teasers": {
+      "raw": 9487,
+      "files": 1
+    },
+    "th": {
+      "raw": 98699,
+      "files": 0
+    },
+    "tr": {
+      "raw": 49960,
+      "files": 2
+    },
+    "uk": {
+      "raw": 75230,
+      "files": 1
+    },
+    "vi": {
+      "raw": 59211,
+      "files": 1
+    },
+    "welcome": {
+      "raw": 45758,
+      "files": 1
+    },
+    "zh": {
+      "raw": 42610,
+      "files": 1
+    },
+    "zh-TW": {
+      "raw": 42658,
+      "files": 0
+    }
+  }
+}
